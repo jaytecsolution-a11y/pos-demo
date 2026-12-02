@@ -351,7 +351,7 @@ input::placeholder { color: var(--muted); }
 .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; flex-shrink: 0; }
 .chips::-webkit-scrollbar { display: none; }
 .product-grid {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); grid-auto-rows: max-content; gap: 12px;
   overflow-y: auto; align-content: start; padding: 2px 4px 12px 2px; flex: 1; min-height: 0;
 }
 .tile {
